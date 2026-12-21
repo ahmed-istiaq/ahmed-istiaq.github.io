@@ -85,7 +85,7 @@ h1 span{display:block}
 .explore{max-width:1180px;margin:0 auto;padding:40px max(20px,4vw) 110px}
 .explore h2{font:500 11px/1 var(--mono);letter-spacing:.26em;text-transform:uppercase;color:var(--or2);margin-bottom:22px;display:flex;align-items:center;gap:14px}
 .explore h2::after{content:"";flex:1;height:1px;background:var(--ln)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .card{position:relative;display:flex;flex-direction:column;gap:14px;min-height:230px;padding:26px;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,rgba(28,22,18,.78),rgba(14,12,10,.78));border:1px solid var(--ln);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .5s var(--ease),border-color .3s}
 .card::before{content:"";position:absolute;inset:auto -30% -60% -30%;height:80%;background:radial-gradient(closest-side,rgba(240,89,42,.34),transparent);opacity:0;transition:opacity .5s;pointer-events:none}
 .card:hover{transform:translateY(-6px);border-color:rgba(240,89,42,.55)}
@@ -110,7 +110,7 @@ footer{position:relative;z-index:5;max-width:1180px;margin:0 auto;padding:0 max(
  nav.pill{justify-self:center}
  nav.pill a{padding:8px 12px;font-size:12px}
  nav.pill a.hm{display:none}
- .cards{grid-template-columns:1fr}
+ .cards{grid-template-columns:repeat(2,1fr)}
  .card{min-height:0}
  .side,.lines i:nth-child(2),.lines i:nth-child(4){display:none}
 }
@@ -121,6 +121,7 @@ footer{position:relative;z-index:5;max-width:1180px;margin:0 auto;padding:0 max(
  .hero{padding-top:150px}
  .hcta .t{display:none}
  .hcta{padding:11px}
+ .cards{grid-template-columns:1fr}
  .btn{width:100%;justify-content:center}
  .cta{width:100%;max-width:340px}
 }
@@ -175,8 +176,14 @@ footer{position:relative;z-index:5;max-width:1180px;margin:0 auto;padding:0 max(
         <p>A 3D library of handwritten MBBS notes and books, shelf by shelf.</p>
         <span class="go">Enter the library <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
       </a>
-      <a class="card rv" href="https://t.me/medinote_139" rel="noopener" style="--d:.25s">
+      <a class="card rv" href="/Anatomy-album/" style="--d:.25s">
         <span class="n">03</span>
+        <h3>Anatomy Vault</h3>
+        <p>Cadaver dissection and viscera videos with an interactive 3D body.</p>
+        <span class="go">Open Anatomy Vault <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></span>
+      </a>
+      <a class="card rv" href="https://t.me/medinote_139" rel="noopener" style="--d:.35s">
+        <span class="n">04</span>
         <h3>Telegram Channel</h3>
         <p>Follow MediNote on Telegram for new notes and updates.</p>
         <span class="go">Join the channel <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></span>

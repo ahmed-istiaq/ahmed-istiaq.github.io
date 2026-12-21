@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://ahmed-istiaq.github.io/sitemap.xml
 Sitemap: https://ahmed-istiaq.github.io/ahmeds_portfolio/sitemap.xml
+Sitemap: https://ahmed-istiaq.github.io/Anatomy-album/sitemap.xml
